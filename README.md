@@ -43,16 +43,3 @@ The initial records were extracted from the five weekday sheets (Monday to Frida
 
 The supplied timetable includes some cells with incomplete or irregular text, and some entries such as BIS / Chapel Seminar. These are retained as displayed rather than silently rewritten. The application is a simple timetable manager, not an automatic timetable-generation engine. It does not independently verify lecturer availability, student-group conflicts, venue capacity or academic rules.
 
-## GitHub
-Create a repository named `Course-Venue-Lecturer-Timetable`, then from this folder run:
-
-```bash
-git init
-git add .
-git commit -m "Initial timetable system"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/Course-Venue-Lecturer-Timetable.git
-git push -u origin main
-```
-
-Replace `YOUR-USERNAME` with your GitHub username.
